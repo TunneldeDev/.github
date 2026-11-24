@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Tunnelde support and questions
+    url: https://github.com/TunneldeDev/Tunnelde/issues/new/choose
+    about: Report a reproducible bug or request a feature for the desktop application.
+  - name: Plugin review and marketplace
+    url: https://github.com/TunneldeDev/Tunnelde-hub/issues/new/choose
+    about: Submit or discuss a plugin, theme or registry change.
+  - name: Security report
+    url: https://github.com/TunneldeDev/Tunnelde/security/policy
+    about: Report vulnerabilities privately. Do not disclose them in a public issue.
