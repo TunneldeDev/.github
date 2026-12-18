@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/TunneldeDev/Tunnelde/main/assets/brand/tunnelde-mark-1024.png" width="112" alt="Tunnelde icon" />
+  <img src="https://raw.githubusercontent.com/TunneldeDev/.github/main/assets/tunnelde.png" width="112" alt="Tunnelde icon" />
 </p>
 
 <h1 align="center">Tunnelde</h1>
@@ -14,8 +14,8 @@
 <p align="center">
   <a href="https://github.com/TunneldeDev/Tunnelde/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/TunneldeDev/Tunnelde?display_name=tag&sort=semver&style=flat-square" /></a>
   <a href="https://github.com/TunneldeDev/Tunnelde/blob/dev/LICENSE"><img alt="License: GPL-3.0-only" src="https://img.shields.io/badge/license-GPL--3.0--only-blue?style=flat-square" /></a>
-  <img alt="Platforms" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-4c6fff?style=flat-square" />
-  <img alt="Built with Rust and Tauri" src="https://img.shields.io/badge/built%20with-Rust%20%2B%20Tauri-24c8db?style=flat-square" />
+  <img alt="Platforms" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-526a81?style=flat-square" />
+  <img alt="Built with Rust and Tauri" src="https://img.shields.io/badge/built%20with-Rust%20%2B%20Tauri-435a70?style=flat-square" />
 </p>
 
 <p align="center">
