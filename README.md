@@ -17,13 +17,21 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TunneldeDev/Tunnelde/releases/latest"><strong>Download Tunnelde</strong></a>
-  ·
-  <a href="https://github.com/TunneldeDev/Tunnelde">Source code</a>
-  ·
-  <a href="https://github.com/TunneldeDev/Tunnelde-hub">Plugin Hub</a>
-  ·
-  <a href="https://github.com/TunneldeDev/Tunnelde-plugin-sdk">Plugin SDK</a>
+  <a href="https://tunnelde.dev/en-us/">Website</a> ·
+  <a href="https://tunnelde.dev/en-us/download/"><strong>Download Tunnelde</strong></a> ·
+  <a href="https://docs.tunnelde.dev/en-us/">Documentation</a> ·
+  <a href="https://plugins.tunnelde.dev/en-us/">Plugin marketplace</a>
+  <br />
+  <a href="https://tunnelde.dev/zh-cn/">官网</a> ·
+  <a href="https://tunnelde.dev/zh-cn/download/"><strong>下载 Tunnelde</strong></a> ·
+  <a href="https://docs.tunnelde.dev/zh-cn/">使用文档</a> ·
+  <a href="https://plugins.tunnelde.dev/zh-cn/">插件市场</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/TunneldeDev/Tunnelde">Desktop source / 桌面源码</a> ·
+  <a href="https://github.com/TunneldeDev/Tunnelde-hub">Hub repository / Hub 仓库</a> ·
+  <a href="https://github.com/TunneldeDev/Tunnelde-plugin-sdk">Plugin SDK / 插件 SDK</a>
 </p>
 
 Tunnelde brings remote hosts, terminals, dual-pane files, transfers, port forwarding and monitoring
@@ -54,27 +62,28 @@ Tunnelde 将远程主机、终端、双栏文件管理、传输、端口转发�
 
 ### Official plugins
 
-| | | |
-| --- | --- | --- |
-| [Tunnelde AI](https://github.com/TunneldeDev/Tunnelde-plugin-tunnelde-ai) | [Codex](https://github.com/TunneldeDev/Tunnelde-plugin-tunnelde-codex) | [Claude Code](https://github.com/TunneldeDev/Tunnelde-plugin-tunnelde-claude-code) |
-| [Pi](https://github.com/TunneldeDev/Tunnelde-plugin-tunnelde-pi) | [Tunnelde MCP](https://github.com/TunneldeDev/Tunnelde-plugin-tunnelde-mcp) | [SSHFS](https://github.com/TunneldeDev/Tunnelde-plugin-sshfs) |
-| [SSHFS Lite](https://github.com/TunneldeDev/Tunnelde-plugin-sshfs-lite) | [Syntax Highlighting](https://github.com/TunneldeDev/Tunnelde-plugin-syntax-highlighting) | [Studio Themes](https://github.com/TunneldeDev/Tunnelde-plugin-studio-themes) |
-| [File Previews](https://github.com/TunneldeDev/Tunnelde-plugin-file-previews) | [File Icons](https://github.com/TunneldeDev/Tunnelde-plugin-file-icons) | [JSON Formatter](https://github.com/TunneldeDev/Tunnelde-plugin-json-formatter) |
-| [JSONL Log Viewer](https://github.com/TunneldeDev/Tunnelde-plugin-jsonl-log-viewer) | [CSV to JSON](https://github.com/TunneldeDev/Tunnelde-plugin-csv-to-json) | [Timestamp Converter](https://github.com/TunneldeDev/Tunnelde-plugin-timestamp) |
-| [UUID Generator](https://github.com/TunneldeDev/Tunnelde-plugin-uuid) | [Text Checksum](https://github.com/TunneldeDev/Tunnelde-plugin-text-checksum) | [Byte Units](https://github.com/TunneldeDev/Tunnelde-plugin-byte-units) |
-| [Unix Permissions](https://github.com/TunneldeDev/Tunnelde-plugin-unix-permissions) | [Unicode Inspector](https://github.com/TunneldeDev/Tunnelde-plugin-unicode-inspector) | |
+Browse [all plugins](https://plugins.tunnelde.dev/en-us/plugins/) or [themes](https://plugins.tunnelde.dev/en-us/themes/) in the marketplace.
 
-Browse the complete catalogue in **[Tunnelde Hub](https://github.com/TunneldeDev/Tunnelde-hub#available-packages)**.
+在插件市场浏览[全部插件](https://plugins.tunnelde.dev/zh-cn/plugins/)或[主题](https://plugins.tunnelde.dev/zh-cn/themes/)。
+
+| Category | Source repositories |
+| --- | --- |
+| AI and MCP | [Tunnelde AI](https://github.com/TunneldeDev/Tunnelde-plugin-tunnelde-ai) · [Codex](https://github.com/TunneldeDev/Tunnelde-plugin-tunnelde-codex) · [Claude Code](https://github.com/TunneldeDev/Tunnelde-plugin-tunnelde-claude-code) · [Pi](https://github.com/TunneldeDev/Tunnelde-plugin-tunnelde-pi) · [Tunnelde MCP](https://github.com/TunneldeDev/Tunnelde-plugin-tunnelde-mcp) |
+| SSH and commands | [Quick Commands](https://github.com/TunneldeDev/Tunnelde-plugin-quick-commands) · [SSHFS](https://github.com/TunneldeDev/Tunnelde-plugin-sshfs) · [SSHFS Lite](https://github.com/TunneldeDev/Tunnelde-plugin-sshfs-lite) |
+| Files and editing | [File Previews](https://github.com/TunneldeDev/Tunnelde-plugin-file-previews) · [File Icons](https://github.com/TunneldeDev/Tunnelde-plugin-file-icons) · [Syntax Highlighting](https://github.com/TunneldeDev/Tunnelde-plugin-syntax-highlighting) · [Prettier](https://github.com/TunneldeDev/Tunnelde-plugin-prettier) |
+| Appearance | [Studio Themes](https://github.com/TunneldeDev/Tunnelde-plugin-studio-themes) · [Application Icons](https://github.com/TunneldeDev/Tunnelde-plugin-application-icons) |
 
 ## Build a plugin
 
 1. Create a repository from **[Tunnelde-plugin-template](https://github.com/TunneldeDev/Tunnelde-plugin-template)**.
-2. Follow the **[Plugin SDK guide](https://github.com/TunneldeDev/Tunnelde-plugin-sdk/blob/main/sdk/README.md)**.
-3. Build, verify and package the plugin.
-4. Register it through a pull request to **[Tunnelde Hub](https://github.com/TunneldeDev/Tunnelde-hub)**.
+2. Follow the [Plugin SDK guide](https://docs.tunnelde.dev/en-us/sdk/) and consult the [SDK reference on GitHub](https://github.com/TunneldeDev/Tunnelde-plugin-sdk/blob/main/sdk/README.md).
+3. [Build, test and publish the plugin](https://plugins.tunnelde.dev/en-us/publish/) from its own repository.
+4. Submit a [catalogue pull request](https://github.com/TunneldeDev/Tunnelde-hub/blob/main/CONTRIBUTING.md) to **[Tunnelde Hub](https://github.com/TunneldeDev/Tunnelde-hub)**.
 
 Plugin releases are independent of desktop releases. Executable plugins run with the local user's
 permissions; API permissions are not an operating-system sandbox. Themes are data-only.
+
+开发插件时，请参考[插件 SDK 指南](https://docs.tunnelde.dev/zh-cn/sdk/)和[发布指南](https://plugins.tunnelde.dev/zh-cn/publish/)。发布后，向 Tunnelde Hub [提交收录申请](https://github.com/TunneldeDev/Tunnelde-hub/blob/main/CONTRIBUTING.zh-cn.md)。
 
 ## Contributing and support
 
